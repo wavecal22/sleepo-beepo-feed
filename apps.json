@@ -1,0 +1,19 @@
+{
+  "name": "sleepO beepO Source",
+  "identifier": "com.calvinbliss.sleepobeepo.source",
+  "apps": [
+    {
+      "name": "sleepO beepO",
+      "bundleIdentifier": "com.calvinbliss.sleepobeepo",
+      "developerName": "Calvin Bliss",
+      "version": "1.4.53",
+      "buildVersion": "71",
+      "versionDate": "2026-12-08T05:14:26Z",
+      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.53-71/sleepO-beepO.ipa",
+      "localizedDescription": "Free phone-only sleep tracker: sleep stages, snore clips, smart alarm.",
+      "iconURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/icon.png",
+      "size": 9074667
+    }
+  ],
+  "news": []
+}
