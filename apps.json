@@ -6,13 +6,13 @@
       "name": "sleepO beepO",
       "bundleIdentifier": "com.calvinbliss.sleepobeepo",
       "developerName": "Calvin Bliss",
-      "version": "1.4.58",
-      "buildVersion": "76",
-      "versionDate": "2026-12-12T08:59:55Z",
-      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.58-76/sleepO-beepO.ipa",
-      "localizedDescription": "Free phone-only sleep tracker: sleep stages, snore clips, smart alarm.",
+      "version": "1.4.59",
+      "buildVersion": "77",
+      "versionDate": "2026-12-12T17:43:59Z",
+      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.59-77/sleepO-beepO.ipa",
+      "localizedDescription": "Wake-up questions now sit in the report above Sounds (and autosave). Duplicate-clip merge widened so the same audio is never presented twice.",
       "iconURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/icon.png",
-      "size": 9099964
+      "size": 9106389
     }
   ],
   "news": []
