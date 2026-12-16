@@ -6,14 +6,14 @@
       "name": "sleepO beepO",
       "bundleIdentifier": "com.calvinbliss.sleepobeepo",
       "developerName": "Calvin Bliss",
-      "version": "1.4.59",
-      "buildVersion": "77",
-      "versionDate": "2026-12-12T17:43:59Z",
-      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.59-77/sleepO-beepO.ipa",
-      "localizedDescription": "Wake-up questions now sit in the report above Sounds (and autosave). Duplicate-clip merge widened so the same audio is never presented twice.",
+      "version": "1.4.61",
+      "buildVersion": "79",
+      "versionDate": "2026-12-16T21:10:50Z",
+      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.61-79/sleepO-beepO.ipa",
+      "localizedDescription": "Untagged clips inbox at the top of History: every unlabelled clip across all nights in one list, tagged clips stay visible until you leave. Session metadata stamp records app version, cleaner settings, and compression stats. Interruption recovery now retries every minute instead of giving up (the Dec 15 lost-hours fix), no phantom events during recording gaps, and AAC compression failures now log their reason with a bitrate fallback.",
       "iconURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/icon-v2.png",
-      "size": 9106389,
-      "versionDescription": "Wake-up questions now sit in the report above Sounds (and autosave). Duplicate-clip merge widened so the same audio is never presented twice."
+      "size": 9157622,
+      "versionDescription": "Untagged clips inbox at the top of History: every unlabelled clip across all nights in one list, tagged clips stay visible until you leave. Session metadata stamp records app version, cleaner settings, and compression stats. Interruption recovery now retries every minute instead of giving up (the Dec 15 lost-hours fix), no phantom events during recording gaps, and AAC compression failures now log their reason with a bitrate fallback."
     }
   ],
   "news": []
