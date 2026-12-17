@@ -6,14 +6,14 @@
       "name": "sleepO beepO",
       "bundleIdentifier": "com.calvinbliss.sleepobeepo",
       "developerName": "Calvin Bliss",
-      "version": "1.4.61",
-      "buildVersion": "79",
-      "versionDate": "2026-12-16T21:10:50Z",
-      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.61-79/sleepO-beepO.ipa",
-      "localizedDescription": "Untagged clips inbox at the top of History: every unlabelled clip across all nights in one list, tagged clips stay visible until you leave. Session metadata stamp records app version, cleaner settings, and compression stats. Interruption recovery now retries every minute instead of giving up (the Dec 15 lost-hours fix), no phantom events during recording gaps, and AAC compression failures now log their reason with a bitrate fallback.",
+      "version": "1.4.62",
+      "buildVersion": "80",
+      "versionDate": "2026-12-17T02:43:44Z",
+      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.62-80/sleepO-beepO.ipa",
+      "localizedDescription": "Wind-down video fix: sound on by default (playback audio session ignores the silent switch, embed player, forced unmute), and the page controls respond again. Also includes everything from 1.4.61: untagged clips inbox in History, session metadata stamp, interruption recovery that retries every minute, compression failure logging.",
       "iconURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/icon-v2.png",
-      "size": 9157622,
-      "versionDescription": "Untagged clips inbox at the top of History: every unlabelled clip across all nights in one list, tagged clips stay visible until you leave. Session metadata stamp records app version, cleaner settings, and compression stats. Interruption recovery now retries every minute instead of giving up (the Dec 15 lost-hours fix), no phantom events during recording gaps, and AAC compression failures now log their reason with a bitrate fallback."
+      "size": 9160500,
+      "versionDescription": "Wind-down video fix: sound on by default (playback audio session ignores the silent switch, embed player, forced unmute), and the page controls respond again. Also includes everything from 1.4.61: untagged clips inbox in History, session metadata stamp, interruption recovery that retries every minute, compression failure logging."
     }
   ],
   "news": []
