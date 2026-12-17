@@ -6,14 +6,14 @@
       "name": "sleepO beepO",
       "bundleIdentifier": "com.calvinbliss.sleepobeepo",
       "developerName": "Calvin Bliss",
-      "version": "1.4.69",
-      "buildVersion": "87",
-      "versionDate": "2026-12-17T12:41:05Z",
-      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.69-87/sleepO-beepO.ipa",
-      "localizedDescription": "The app now checks for updates on launch and shows a banner when one exists \u2014 tap it and SideStore opens for you. Bigger star/thumbs-down buttons with real spacing, one bright keyboard Done button, untagged inbox four per page so they all fit.",
+      "version": "1.4.72",
+      "buildVersion": "90",
+      "versionDate": "2026-12-17T13:10:14Z",
+      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.72-90/sleepO-beepO.ipa",
+      "localizedDescription": "Crash fix for the untagged inbox, and wind-down video Error 153 fixed (proper embed wrapper). Note: sleep tracking no longer auto-starts when the wind-down video ends \u2014 tap Skip when it's done; proper end detection returns in a later build.",
       "iconURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/icon-v2.png",
-      "size": 9236685,
-      "versionDescription": "The app now checks for updates on launch and shows a banner when one exists \u2014 tap it and SideStore opens for you. Bigger star/thumbs-down buttons with real spacing, one bright keyboard Done button, untagged inbox four per page so they all fit."
+      "size": 9232605,
+      "versionDescription": "Crash fix for the untagged inbox, and wind-down video Error 153 fixed (proper embed wrapper). Note: sleep tracking no longer auto-starts when the wind-down video ends \u2014 tap Skip when it's done; proper end detection returns in a later build."
     }
   ],
   "news": []
