@@ -6,14 +6,14 @@
       "name": "sleepO beepO",
       "bundleIdentifier": "com.calvinbliss.sleepobeepo",
       "developerName": "Calvin Bliss",
-      "version": "1.4.63",
-      "buildVersion": "81",
-      "versionDate": "2026-12-17T11:04:09Z",
-      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.63-81/sleepO-beepO.ipa",
-      "localizedDescription": "Untagged inbox rework: five clips at a time, oldest first, with full waveform playback and scrubbing like the night report. Tag a few, tap Log tagged, and the page refills. Previous/Next page through the rest, with a count of what's left.",
+      "version": "1.4.66",
+      "buildVersion": "84",
+      "versionDate": "2026-12-17T11:30:59Z",
+      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.66-84/sleepO-beepO.ipa",
+      "localizedDescription": "Untagged inbox polish: five clips fit on one page, playback fixed (clips from different nights were sharing play state), speaker/earpiece toggle added, keyboard dismisses with Done or a scroll. Historical duplicate clips are weeded out automatically \u2014 your tagged copy is always the one kept.",
       "iconURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/icon-v2.png",
-      "size": 9180735,
-      "versionDescription": "Untagged inbox rework: five clips at a time, oldest first, with full waveform playback and scrubbing like the night report. Tag a few, tap Log tagged, and the page refills. Previous/Next page through the rest, with a count of what's left."
+      "size": 9197786,
+      "versionDescription": "Untagged inbox polish: five clips fit on one page, playback fixed (clips from different nights were sharing play state), speaker/earpiece toggle added, keyboard dismisses with Done or a scroll. Historical duplicate clips are weeded out automatically \u2014 your tagged copy is always the one kept."
     }
   ],
   "news": []
