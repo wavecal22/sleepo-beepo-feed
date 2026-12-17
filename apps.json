@@ -6,14 +6,14 @@
       "name": "sleepO beepO",
       "bundleIdentifier": "com.calvinbliss.sleepobeepo",
       "developerName": "Calvin Bliss",
-      "version": "1.4.68",
-      "buildVersion": "86",
-      "versionDate": "2026-12-17T12:13:43Z",
-      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.68-86/sleepO-beepO.ipa",
-      "localizedDescription": "Junk is now a thumbs-down button beside the star \u2014 top-right is the good/bad verdict, content tags below. Content tags order themselves by how much you use them across your library, most-used leftmost, drifting automatically as habits change. Speaker toggle moved to the top-right of the untagged page for more room.",
+      "version": "1.4.69",
+      "buildVersion": "87",
+      "versionDate": "2026-12-17T12:41:05Z",
+      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.69-87/sleepO-beepO.ipa",
+      "localizedDescription": "The app now checks for updates on launch and shows a banner when one exists \u2014 tap it and SideStore opens for you. Bigger star/thumbs-down buttons with real spacing, one bright keyboard Done button, untagged inbox four per page so they all fit.",
       "iconURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/icon-v2.png",
-      "size": 9211711,
-      "versionDescription": "Junk is now a thumbs-down button beside the star \u2014 top-right is the good/bad verdict, content tags below. Content tags order themselves by how much you use them across your library, most-used leftmost, drifting automatically as habits change. Speaker toggle moved to the top-right of the untagged page for more room."
+      "size": 9236685,
+      "versionDescription": "The app now checks for updates on launch and shows a banner when one exists \u2014 tap it and SideStore opens for you. Bigger star/thumbs-down buttons with real spacing, one bright keyboard Done button, untagged inbox four per page so they all fit."
     }
   ],
   "news": []
