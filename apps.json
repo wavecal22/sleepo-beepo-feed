@@ -6,14 +6,14 @@
       "name": "sleepO beepO",
       "bundleIdentifier": "com.calvinbliss.sleepobeepo",
       "developerName": "Calvin Bliss",
-      "version": "1.4.72",
-      "buildVersion": "90",
-      "versionDate": "2026-12-17T13:10:14Z",
-      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.72-90/sleepO-beepO.ipa",
-      "localizedDescription": "Crash fix for the untagged inbox, and wind-down video Error 153 fixed (proper embed wrapper). Note: sleep tracking no longer auto-starts when the wind-down video ends \u2014 tap Skip when it's done; proper end detection returns in a later build.",
+      "version": "1.4.73",
+      "buildVersion": "91",
+      "versionDate": "2026-12-17T23:22:07Z",
+      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.73-91/sleepO-beepO.ipa",
+      "localizedDescription": "Untagged inbox crash, take two: a clip shorter than its waveform window trapped the peak loader. Guarded now \u2014 short or missing clips just show a flat waveform.",
       "iconURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/icon-v2.png",
-      "size": 9232605,
-      "versionDescription": "Crash fix for the untagged inbox, and wind-down video Error 153 fixed (proper embed wrapper). Note: sleep tracking no longer auto-starts when the wind-down video ends \u2014 tap Skip when it's done; proper end detection returns in a later build."
+      "size": 9232874,
+      "versionDescription": "Untagged inbox crash, take two: a clip shorter than its waveform window trapped the peak loader. Guarded now \u2014 short or missing clips just show a flat waveform."
     }
   ],
   "news": []
