@@ -6,14 +6,14 @@
       "name": "sleepO beepO",
       "bundleIdentifier": "com.calvinbliss.sleepobeepo",
       "developerName": "Calvin Bliss",
-      "version": "1.4.74",
-      "buildVersion": "92",
-      "versionDate": "2026-12-18T12:41:48Z",
-      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.74-92/sleepO-beepO.ipa",
-      "localizedDescription": "Wind-down video, round three: Error 152-4 fixed with a neutral embed origin. Includes the untagged inbox crash guard from 1.4.73.",
+      "version": "1.4.75",
+      "buildVersion": "93",
+      "versionDate": "2026-12-18T19:06:30Z",
+      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.75-93/sleepO-beepO.ipa",
+      "localizedDescription": "Morning Reading checkboxes: a circular bubble at the top and bottom of every section. Checking it is the only way the reading advances \u2014 unchecked, the same section returns tomorrow. Opens at the earliest unchecked section, with a Today's reading badge, a progress bar, and a jump-to-today link when browsing. Includes the wind-down and untagged inbox fixes.",
       "iconURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/icon-v2.png",
-      "size": 9232796,
-      "versionDescription": "Wind-down video, round three: Error 152-4 fixed with a neutral embed origin. Includes the untagged inbox crash guard from 1.4.73."
+      "size": 9267195,
+      "versionDescription": "Morning Reading checkboxes: a circular bubble at the top and bottom of every section. Checking it is the only way the reading advances \u2014 unchecked, the same section returns tomorrow. Opens at the earliest unchecked section, with a Today's reading badge, a progress bar, and a jump-to-today link when browsing. Includes the wind-down and untagged inbox fixes."
     }
   ],
   "news": []
