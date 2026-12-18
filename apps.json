@@ -6,14 +6,14 @@
       "name": "sleepO beepO",
       "bundleIdentifier": "com.calvinbliss.sleepobeepo",
       "developerName": "Calvin Bliss",
-      "version": "1.4.73",
-      "buildVersion": "91",
-      "versionDate": "2026-12-17T23:22:07Z",
-      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.73-91/sleepO-beepO.ipa",
-      "localizedDescription": "Untagged inbox crash, take two: a clip shorter than its waveform window trapped the peak loader. Guarded now \u2014 short or missing clips just show a flat waveform.",
+      "version": "1.4.74",
+      "buildVersion": "92",
+      "versionDate": "2026-12-18T12:41:48Z",
+      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.74-92/sleepO-beepO.ipa",
+      "localizedDescription": "Wind-down video, round three: Error 152-4 fixed with a neutral embed origin. Includes the untagged inbox crash guard from 1.4.73.",
       "iconURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/icon-v2.png",
-      "size": 9232874,
-      "versionDescription": "Untagged inbox crash, take two: a clip shorter than its waveform window trapped the peak loader. Guarded now \u2014 short or missing clips just show a flat waveform."
+      "size": 9232796,
+      "versionDescription": "Wind-down video, round three: Error 152-4 fixed with a neutral embed origin. Includes the untagged inbox crash guard from 1.4.73."
     }
   ],
   "news": []
