@@ -6,14 +6,14 @@
       "name": "sleepO beepO",
       "bundleIdentifier": "com.calvinbliss.sleepobeepo",
       "developerName": "Calvin Bliss",
-      "version": "1.4.75",
-      "buildVersion": "93",
-      "versionDate": "2026-12-18T19:06:30Z",
-      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.75-93/sleepO-beepO.ipa",
-      "localizedDescription": "Morning Reading checkboxes: a circular bubble at the top and bottom of every section. Checking it is the only way the reading advances \u2014 unchecked, the same section returns tomorrow. Opens at the earliest unchecked section, with a Today's reading badge, a progress bar, and a jump-to-today link when browsing. Includes the wind-down and untagged inbox fixes.",
+      "version": "1.4.76",
+      "buildVersion": "94",
+      "versionDate": "2026-12-23T04:40:53Z",
+      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.76-94/sleepO-beepO.ipa",
+      "localizedDescription": "New sleep screen: glossy battery under the moon (red \"Not plugged in\" warning only when unplugged), NOW and WAKE BY in ticking seven-segment clock digits, and a ghost-wave orb that swells with sound and ripples with movement instead of the two meters. Screen dims after 10 seconds; tap to wake it. Alarm notification now has Wake Up, Snooze, and One More Cycle buttons right on the banner. Safety alarm: the backup now rings 5 minutes after your latest possible wake time (including snooze and one more cycle), so wake time can live only in sleepO beepO. Morning questions: \"Caffeine late\" replaces \"Coffee late\"; Alcohol, Nose strip, and Mouth tape removed.",
       "iconURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/icon-v2.png",
-      "size": 9267195,
-      "versionDescription": "Morning Reading checkboxes: a circular bubble at the top and bottom of every section. Checking it is the only way the reading advances \u2014 unchecked, the same section returns tomorrow. Opens at the earliest unchecked section, with a Today's reading badge, a progress bar, and a jump-to-today link when browsing. Includes the wind-down and untagged inbox fixes."
+      "size": 9322273,
+      "versionDescription": "New sleep screen: glossy battery under the moon (red \"Not plugged in\" warning only when unplugged), NOW and WAKE BY in ticking seven-segment clock digits, and a ghost-wave orb that swells with sound and ripples with movement instead of the two meters. Screen dims after 10 seconds; tap to wake it. Alarm notification now has Wake Up, Snooze, and One More Cycle buttons right on the banner. Safety alarm: the backup now rings 5 minutes after your latest possible wake time (including snooze and one more cycle), so wake time can live only in sleepO beepO. Morning questions: \"Caffeine late\" replaces \"Coffee late\"; Alcohol, Nose strip, and Mouth tape removed."
     }
   ],
   "news": []
