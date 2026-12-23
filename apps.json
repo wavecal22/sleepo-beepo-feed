@@ -6,14 +6,14 @@
       "name": "sleepO beepO",
       "bundleIdentifier": "com.calvinbliss.sleepobeepo",
       "developerName": "Calvin Bliss",
-      "version": "1.4.81",
-      "buildVersion": "102",
-      "versionDate": "2026-12-23T08:14:47Z",
-      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.81-102/sleepO-beepO.ipa",
-      "localizedDescription": "Classic 80s clock digits rebuilt properly: pointed hexagonal segments with clean gaps at every joint, slimmer, bigger colon dots. Voice ring is now a real spectrum wrapped around the circle: bass at 11:45, frequencies rising clockwise to the top of the spoken voice at noon, rings bulge where your voice's energy is and echo out after you stop. Comets unblocked: navigation backgrounds cleared on all four pages, sleep summary and Morning Reading, cards translucent, comet paths spread out with the first entering top-right toward the logo. Timeline nodes: purple circles gone, moon and sun disc at full node size with rays. Dim wake tap fixed: full-screen tap target while dimmed, instant snap-back, 25s delay verified.",
+      "version": "1.4.82",
+      "buildVersion": "103",
+      "versionDate": "2026-12-23T09:59:19Z",
+      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.82-103/sleepO-beepO.ipa",
+      "localizedDescription": "New clock digits: Sports Black 9-segment numerals (Posy-inspired, Calvin-tuned) \u2014 one rounded silhouette sliced by unequal cuts, ellipse middle, colon made from the middle segment. Dim: full 60 seconds before dimming, undim effectively instant. Talking clips unchopped: continuous speech is now one episode with one long clip, nothing dropped between windows. Voice ring: more detail and spikes (48 spectrum bands), smaller in its square so rings never clip the edge. Wind-down skip crash hardening + logging.",
       "iconURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/icon-v2.png",
-      "size": 9330624,
-      "versionDescription": "Classic 80s clock digits rebuilt properly: pointed hexagonal segments with clean gaps at every joint, slimmer, bigger colon dots. Voice ring is now a real spectrum wrapped around the circle: bass at 11:45, frequencies rising clockwise to the top of the spoken voice at noon, rings bulge where your voice's energy is and echo out after you stop. Comets unblocked: navigation backgrounds cleared on all four pages, sleep summary and Morning Reading, cards translucent, comet paths spread out with the first entering top-right toward the logo. Timeline nodes: purple circles gone, moon and sun disc at full node size with rays. Dim wake tap fixed: full-screen tap target while dimmed, instant snap-back, 25s delay verified."
+      "size": 9338888,
+      "versionDescription": "New clock digits: Sports Black 9-segment numerals (Posy-inspired, Calvin-tuned) \u2014 one rounded silhouette sliced by unequal cuts, ellipse middle, colon made from the middle segment. Dim: full 60 seconds before dimming, undim effectively instant. Talking clips unchopped: continuous speech is now one episode with one long clip, nothing dropped between windows. Voice ring: more detail and spikes (48 spectrum bands), smaller in its square so rings never clip the edge. Wind-down skip crash hardening + logging."
     }
   ],
   "news": []
