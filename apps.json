@@ -6,14 +6,14 @@
       "name": "sleepO beepO",
       "bundleIdentifier": "com.calvinbliss.sleepobeepo",
       "developerName": "Calvin Bliss",
-      "version": "1.4.78",
-      "buildVersion": "97",
-      "versionDate": "2026-12-23T04:59:45Z",
-      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.78-97/sleepO-beepO.ipa",
-      "localizedDescription": "Sleep screen fixes: seven-segment clock digits rebuilt with proper aligned segments; screen now dims after 25 seconds instead of 10; battery percent rounds correctly; orb redesigned \u2014 a small center ring with a tilt dot inside, and circles emanate outward only while sound is present, fading as they expand; clocks follow your system 12/24-hour setting (AM/PM shown only in 12-hour). Also includes the Fade to Black settings toggle from 1.4.77.",
+      "version": "1.4.79",
+      "buildVersion": "98",
+      "versionDate": "2026-12-23T06:00:40Z",
+      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.79-98/sleepO-beepO.ipa",
+      "localizedDescription": "One sky, one moon: comets and stars are now a fixed background behind every page \u2014 swipe between tabs and the sky stays put instead of sliding and cutting off. The moon logo is a single layer that smoothly moves down and expands into the wind-down and sleep screens, no more two logos crossfading. Sleep screen: clock digits slimmer and properly spaced with the glow turned off; sound ripples are pitch-reactive (higher sounds ripple with more undulations) and now echo out to completion after talking stops instead of switching off.",
       "iconURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/icon-v2.png",
-      "size": 9343457,
-      "versionDescription": "Sleep screen fixes: seven-segment clock digits rebuilt with proper aligned segments; screen now dims after 25 seconds instead of 10; battery percent rounds correctly; orb redesigned \u2014 a small center ring with a tilt dot inside, and circles emanate outward only while sound is present, fading as they expand; clocks follow your system 12/24-hour setting (AM/PM shown only in 12-hour). Also includes the Fade to Black settings toggle from 1.4.77."
+      "size": 9312212,
+      "versionDescription": "One sky, one moon: comets and stars are now a fixed background behind every page \u2014 swipe between tabs and the sky stays put instead of sliding and cutting off. The moon logo is a single layer that smoothly moves down and expands into the wind-down and sleep screens, no more two logos crossfading. Sleep screen: clock digits slimmer and properly spaced with the glow turned off; sound ripples are pitch-reactive (higher sounds ripple with more undulations) and now echo out to completion after talking stops instead of switching off."
     }
   ],
   "news": []
