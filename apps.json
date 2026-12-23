@@ -6,14 +6,14 @@
       "name": "sleepO beepO",
       "bundleIdentifier": "com.calvinbliss.sleepobeepo",
       "developerName": "Calvin Bliss",
-      "version": "1.4.80",
-      "buildVersion": "99",
-      "versionDate": "2026-12-23T07:34:47Z",
-      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.80-99/sleepO-beepO.ipa",
-      "localizedDescription": "Visual fix round: moon logo back in its exact home and sleep-screen spots; sound ripples now truly follow your voice pitch (low voice = few broad lobes, high = many fine) and echo out; battery fill colored by level (green/amber/red) plugged or not; tap after dim snaps back instantly; clock digits rebuilt with proper gaps between segments, copied from the approved mockup; moon and sunrise symbols replace the timeline dots; comets back on the sleep summary, first comet enters top-right again, and Trends/Settings rows are translucent so the sky shows through.",
+      "version": "1.4.81",
+      "buildVersion": "102",
+      "versionDate": "2026-12-23T08:14:47Z",
+      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.81-102/sleepO-beepO.ipa",
+      "localizedDescription": "Classic 80s clock digits rebuilt properly: pointed hexagonal segments with clean gaps at every joint, slimmer, bigger colon dots. Voice ring is now a real spectrum wrapped around the circle: bass at 11:45, frequencies rising clockwise to the top of the spoken voice at noon, rings bulge where your voice's energy is and echo out after you stop. Comets unblocked: navigation backgrounds cleared on all four pages, sleep summary and Morning Reading, cards translucent, comet paths spread out with the first entering top-right toward the logo. Timeline nodes: purple circles gone, moon and sun disc at full node size with rays. Dim wake tap fixed: full-screen tap target while dimmed, instant snap-back, 25s delay verified.",
       "iconURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/icon-v2.png",
-      "size": 9317001,
-      "versionDescription": "Visual fix round: moon logo back in its exact home and sleep-screen spots; sound ripples now truly follow your voice pitch (low voice = few broad lobes, high = many fine) and echo out; battery fill colored by level (green/amber/red) plugged or not; tap after dim snaps back instantly; clock digits rebuilt with proper gaps between segments, copied from the approved mockup; moon and sunrise symbols replace the timeline dots; comets back on the sleep summary, first comet enters top-right again, and Trends/Settings rows are translucent so the sky shows through."
+      "size": 9330624,
+      "versionDescription": "Classic 80s clock digits rebuilt properly: pointed hexagonal segments with clean gaps at every joint, slimmer, bigger colon dots. Voice ring is now a real spectrum wrapped around the circle: bass at 11:45, frequencies rising clockwise to the top of the spoken voice at noon, rings bulge where your voice's energy is and echo out after you stop. Comets unblocked: navigation backgrounds cleared on all four pages, sleep summary and Morning Reading, cards translucent, comet paths spread out with the first entering top-right toward the logo. Timeline nodes: purple circles gone, moon and sun disc at full node size with rays. Dim wake tap fixed: full-screen tap target while dimmed, instant snap-back, 25s delay verified."
     }
   ],
   "news": []
