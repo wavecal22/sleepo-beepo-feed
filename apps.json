@@ -6,14 +6,14 @@
       "name": "sleepO beepO",
       "bundleIdentifier": "com.calvinbliss.sleepobeepo",
       "developerName": "Calvin Bliss",
-      "version": "1.4.77",
-      "buildVersion": "96",
-      "versionDate": "2026-12-23T04:54:42Z",
-      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.77-96/sleepO-beepO.ipa",
-      "localizedDescription": "New Settings toggle: \"Fade to Black on sleep start\" (off by default). Turn it on and starting a night first runs your Fade to Black Shortcut to dim the Mac, then the wind-down or sleep tracking begins when you return to the app. Nothing changes on the main screen.",
+      "version": "1.4.78",
+      "buildVersion": "97",
+      "versionDate": "2026-12-23T04:59:45Z",
+      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.78-97/sleepO-beepO.ipa",
+      "localizedDescription": "Sleep screen fixes: seven-segment clock digits rebuilt with proper aligned segments; screen now dims after 25 seconds instead of 10; battery percent rounds correctly; orb redesigned \u2014 a small center ring with a tilt dot inside, and circles emanate outward only while sound is present, fading as they expand; clocks follow your system 12/24-hour setting (AM/PM shown only in 12-hour). Also includes the Fade to Black settings toggle from 1.4.77.",
       "iconURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/icon-v2.png",
-      "size": 9336301,
-      "versionDescription": "New Settings toggle: \"Fade to Black on sleep start\" (off by default). Turn it on and starting a night first runs your Fade to Black Shortcut to dim the Mac, then the wind-down or sleep tracking begins when you return to the app. Nothing changes on the main screen."
+      "size": 9343457,
+      "versionDescription": "Sleep screen fixes: seven-segment clock digits rebuilt with proper aligned segments; screen now dims after 25 seconds instead of 10; battery percent rounds correctly; orb redesigned \u2014 a small center ring with a tilt dot inside, and circles emanate outward only while sound is present, fading as they expand; clocks follow your system 12/24-hour setting (AM/PM shown only in 12-hour). Also includes the Fade to Black settings toggle from 1.4.77."
     }
   ],
   "news": []
