@@ -6,14 +6,14 @@
       "name": "sleepO beepO",
       "bundleIdentifier": "com.calvinbliss.sleepobeepo",
       "developerName": "Calvin Bliss",
-      "version": "1.4.79",
-      "buildVersion": "98",
-      "versionDate": "2026-12-23T06:00:40Z",
-      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.79-98/sleepO-beepO.ipa",
-      "localizedDescription": "One sky, one moon: comets and stars are now a fixed background behind every page \u2014 swipe between tabs and the sky stays put instead of sliding and cutting off. The moon logo is a single layer that smoothly moves down and expands into the wind-down and sleep screens, no more two logos crossfading. Sleep screen: clock digits slimmer and properly spaced with the glow turned off; sound ripples are pitch-reactive (higher sounds ripple with more undulations) and now echo out to completion after talking stops instead of switching off.",
+      "version": "1.4.80",
+      "buildVersion": "99",
+      "versionDate": "2026-12-23T07:34:47Z",
+      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.80-99/sleepO-beepO.ipa",
+      "localizedDescription": "Visual fix round: moon logo back in its exact home and sleep-screen spots; sound ripples now truly follow your voice pitch (low voice = few broad lobes, high = many fine) and echo out; battery fill colored by level (green/amber/red) plugged or not; tap after dim snaps back instantly; clock digits rebuilt with proper gaps between segments, copied from the approved mockup; moon and sunrise symbols replace the timeline dots; comets back on the sleep summary, first comet enters top-right again, and Trends/Settings rows are translucent so the sky shows through.",
       "iconURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/icon-v2.png",
-      "size": 9312212,
-      "versionDescription": "One sky, one moon: comets and stars are now a fixed background behind every page \u2014 swipe between tabs and the sky stays put instead of sliding and cutting off. The moon logo is a single layer that smoothly moves down and expands into the wind-down and sleep screens, no more two logos crossfading. Sleep screen: clock digits slimmer and properly spaced with the glow turned off; sound ripples are pitch-reactive (higher sounds ripple with more undulations) and now echo out to completion after talking stops instead of switching off."
+      "size": 9317001,
+      "versionDescription": "Visual fix round: moon logo back in its exact home and sleep-screen spots; sound ripples now truly follow your voice pitch (low voice = few broad lobes, high = many fine) and echo out; battery fill colored by level (green/amber/red) plugged or not; tap after dim snaps back instantly; clock digits rebuilt with proper gaps between segments, copied from the approved mockup; moon and sunrise symbols replace the timeline dots; comets back on the sleep summary, first comet enters top-right again, and Trends/Settings rows are translucent so the sky shows through."
     }
   ],
   "news": []
