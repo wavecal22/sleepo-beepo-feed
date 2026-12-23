@@ -6,14 +6,14 @@
       "name": "sleepO beepO",
       "bundleIdentifier": "com.calvinbliss.sleepobeepo",
       "developerName": "Calvin Bliss",
-      "version": "1.4.82",
-      "buildVersion": "103",
-      "versionDate": "2026-12-23T09:59:19Z",
-      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.82-103/sleepO-beepO.ipa",
-      "localizedDescription": "New clock digits: Sports Black 9-segment numerals (Posy-inspired, Calvin-tuned) \u2014 one rounded silhouette sliced by unequal cuts, ellipse middle, colon made from the middle segment. Dim: full 60 seconds before dimming, undim effectively instant. Talking clips unchopped: continuous speech is now one episode with one long clip, nothing dropped between windows. Voice ring: more detail and spikes (48 spectrum bands), smaller in its square so rings never clip the edge. Wind-down skip crash hardening + logging.",
+      "version": "1.4.83",
+      "buildVersion": "104",
+      "versionDate": "2026-12-23T19:44:17Z",
+      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.83-104/sleepO-beepO.ipa",
+      "localizedDescription": "Crash fix: the second session in one app launch crashed instantly (last night never tracked) \u2014 breathing-analysis state now resets fully, with guards. Undim responds on touch-down, every tap. Sunrise icon back: rays left/right + arrow top middle. Timeline: gaps before moon/sun, dot node under moon, arrowhead pointing to sun, moon/sun centered on their clocks. Battery shows ~percent: iOS only reports battery to apps in 5% steps, so the number is approximate.",
       "iconURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/icon-v2.png",
-      "size": 9338888,
-      "versionDescription": "New clock digits: Sports Black 9-segment numerals (Posy-inspired, Calvin-tuned) \u2014 one rounded silhouette sliced by unequal cuts, ellipse middle, colon made from the middle segment. Dim: full 60 seconds before dimming, undim effectively instant. Talking clips unchopped: continuous speech is now one episode with one long clip, nothing dropped between windows. Voice ring: more detail and spikes (48 spectrum bands), smaller in its square so rings never clip the edge. Wind-down skip crash hardening + logging."
+      "size": 9342397,
+      "versionDescription": "Crash fix: the second session in one app launch crashed instantly (last night never tracked) \u2014 breathing-analysis state now resets fully, with guards. Undim responds on touch-down, every tap. Sunrise icon back: rays left/right + arrow top middle. Timeline: gaps before moon/sun, dot node under moon, arrowhead pointing to sun, moon/sun centered on their clocks. Battery shows ~percent: iOS only reports battery to apps in 5% steps, so the number is approximate."
     }
   ],
   "news": []
