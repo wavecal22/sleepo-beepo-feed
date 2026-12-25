@@ -6,14 +6,14 @@
       "name": "sleepO beepO",
       "bundleIdentifier": "com.calvinbliss.sleepobeepo",
       "developerName": "Calvin Bliss",
-      "version": "1.4.83",
-      "buildVersion": "104",
-      "versionDate": "2026-12-23T19:44:17Z",
-      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.83-104/sleepO-beepO.ipa",
-      "localizedDescription": "Crash fix: the second session in one app launch crashed instantly (last night never tracked) \u2014 breathing-analysis state now resets fully, with guards. Undim responds on touch-down, every tap. Sunrise icon back: rays left/right + arrow top middle. Timeline: gaps before moon/sun, dot node under moon, arrowhead pointing to sun, moon/sun centered on their clocks. Battery shows ~percent: iOS only reports battery to apps in 5% steps, so the number is approximate.",
+      "version": "1.4.84",
+      "buildVersion": "106",
+      "versionDate": "2026-12-25T10:27:46Z",
+      "downloadURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/ipa/v1.4.84-106/sleepO-beepO.ipa",
+      "localizedDescription": "Siri wake-by: say \"Set my wake-by in sleepO beepO\", Siri asks the time \u2014 wake at 9 means latest by 9:00, smart window 30 min before. \"What's my wake-by time in sleepO beepO\" reports it. Works without opening the app, persists, and moves a live night's alarm + safety alarm. Also in Shortcuts app.",
       "iconURL": "https://raw.githubusercontent.com/wavecal22/sleepo-beepo-feed/main/icon-v2.png",
-      "size": 9342397,
-      "versionDescription": "Crash fix: the second session in one app launch crashed instantly (last night never tracked) \u2014 breathing-analysis state now resets fully, with guards. Undim responds on touch-down, every tap. Sunrise icon back: rays left/right + arrow top middle. Timeline: gaps before moon/sun, dot node under moon, arrowhead pointing to sun, moon/sun centered on their clocks. Battery shows ~percent: iOS only reports battery to apps in 5% steps, so the number is approximate."
+      "size": 9368365,
+      "versionDescription": "Siri wake-by: say \"Set my wake-by in sleepO beepO\", Siri asks the time \u2014 wake at 9 means latest by 9:00, smart window 30 min before. \"What's my wake-by time in sleepO beepO\" reports it. Works without opening the app, persists, and moves a live night's alarm + safety alarm. Also in Shortcuts app."
     }
   ],
   "news": []
